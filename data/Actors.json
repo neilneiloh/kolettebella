@@ -1,0 +1,5 @@
+[
+null,
+{"id":1,"battlerName":"ko_fight","characterIndex":0,"characterName":"ko_walking","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ko_face","traits":[],"initialLevel":1,"maxLevel":99,"name":"Kolette","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"dan_fight","characterIndex":0,"characterName":"dan_walking","classId":4,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"dan_face","traits":[],"initialLevel":1,"maxLevel":99,"name":"Daniel","nickname":"","note":"","profile":""}
+]
